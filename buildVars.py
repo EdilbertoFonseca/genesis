@@ -24,25 +24,16 @@ addon_info = AddonInfo(
 
 It features an intuitive interface for configuring key project information - such as name, description, author, version, and minimum NVDA requirements - and automatically generates the initial project structure based on a customizable template.
 
-Shortcut: NVDA+Shift+G."""),
+Shortcut: NVDA+alt+G."""),
 	# version
-	addon_version="2026.1.0",
+	addon_version="2026.1.1",
 	# Brief changelog for this version
 	# Translators: what's new content for the add-on version to be shown in the add-on store
 	addon_changelog=_("""# Changelog
 
-## New Features
-
-- **Data Persistence:** Creator name and email are now saved in Genesis settings.
-- **Auto-fill:** The "author" field is now automatically prefilled with saved creator details.
-- **Metadata:** Creator details are now automatically applied to generated project metadata.
-
-## Changes and Maintenance
-
-- **Compatibility:** Raised the minimum supported NVDA version to 2026.1.
-- **Documentation:** Added comprehensive documentation for the add-on settings.
-- **Localization:** Updated Portuguese (PT-BR) translations.
-- **Cleanup:** Removed obsolete checkout lint output."""),
+Update version metadata and documentation, add the Brazilian Portuguese locale,
+raise the Crowdin translation threshold, and migrate pre-commit configuration
+to prek."""),
 	# Author(s)
 	addon_author="Edilberto Fonseca <edilberto.fonseca@outlook.com>",
 	# URL for the add-on documentation support

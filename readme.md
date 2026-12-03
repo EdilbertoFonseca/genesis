@@ -1,8 +1,8 @@
-# Genesis – NVDA Add-on Project Generator
+# Genesis - NVDA Add-on Project Generator
 
 * **Author:** Edilberto Fonseca <edilberto.fonseca@outlook.com>
 * **License:** [GPL 2](https://www.gnu.org/licenses/gpl-2.0.html)
-* **Version:** 2026.1.0
+* **Version:** 2026.1.1
 
 ## Description
 
@@ -22,7 +22,7 @@ The generated project structure is based on the official NVDA community add-on t
 * Automatic generation of the initial add-on project structure.
 * Automatic population of essential project metadata.
 * Option to include documentation and localization folders.
-* Option to clone the official NVDA add-on template repository.
+* Option to clone the official NVDA repository.
 * Optional GitHub integration for repository creation and publishing.
 * Dedicated settings panel in NVDA.
 * Secure storage of GitHub access tokens through Windows Credential Manager.
@@ -162,13 +162,15 @@ If a token is already stored, Genesis automatically retrieves it during the crea
 
 ## Keyboard Shortcuts
 
-| Shortcut | Action |
-| --- | --- |
-| NVDA+Alt+G | Opens Genesis. |
-| Alt+G | Generates a new project. |
-| Alt+L | Clears all fields. |
-| Alt+T | Clones the official NVDA repository. |
-| Alt+S | Closes Genesis. |
+| Shortcut           | Action                               |
+| ------------------ | ------------------------------------ |
+| NVDA+Alt+G         | Opens Genesis.                       |
+| Alt+G              | Generates a new project.             |
+| Alt+M              | Opens token management               |
+| Alt+L              | Clears all fields.                   |
+| Alt+N              | Clones the official NVDA repository. |
+| Alt+S              | Opens settings                       |
+| Alt+A or escape or | Closes Genesis.                      |
 
 ## Translation
 

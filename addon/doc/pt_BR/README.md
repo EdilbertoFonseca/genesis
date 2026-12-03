@@ -2,7 +2,7 @@
 
 * **Autor:** Edilberto Fonseca <edilberto.fonseca@outlook.com>
 * **Licença:** [GPL 2](https://www.gnu.org/licenses/gpl-2.0.html)
-* **Versão:** 2026.1.0
+* **Versão:** 2026.1.1
 
 ## Descrição
 
@@ -22,7 +22,7 @@ A estrutura dos projetos gerados é baseada no template oficial da comunidade NV
 * Geração automática da estrutura inicial do complemento.
 * Preenchimento dos metadados essenciais do projeto.
 * Opção para incluir pastas de documentação e localização.
-* Opção para clonar o repositório oficial do template de complementos do NVDA.
+* Opção para clonar o repositório oficial do NVDA.
 * Integração opcional com o GitHub para criação e publicação de repositórios.
 * Painel próprio de configurações no NVDA.
 * Armazenamento seguro do token de acesso ao GitHub por meio do Gerenciador de Credenciais do Windows.
@@ -162,13 +162,15 @@ Quando já existir um token armazenado, o Gênesis o recuperará automaticamente
 
 ## Atalhos de teclado
 
-| Atalho | Ação |
-| --- | --- |
-| NVDA+Alt+G | Abre o Gênesis. |
-| Alt+G | Gera um novo projeto. |
-| Alt+L | Limpa todos os campos. |
-| Alt+T | Clona o repositório oficial do NVDA. |
-| Alt+S | Fecha o Gênesis. |
+| Atalho                | Ação                                 |
+| --------------------- | ------------------------------------ |
+| NVDA+Alt+G            | Abre o Gênesis.                      |
+| Alt+G                 | Gera um novo projeto.                |
+| Alt+T                 | Abre o gerenciamento de tokens       |
+| Alt+L                 | Limpa todos os campos.               |
+| Alt+N                 | Clona o repositório oficial do NVDA. |
+| Alt+C                 | Abre as configurações                |
+| Alt+A ou escape    ou | Fecha o Gênesis.                     |
 
 ## Tradução
 
