@@ -2,11 +2,11 @@
 
 * **Autor:** Edilberto Fonseca <edilberto.fonseca@outlook.com>
 * **Licença:** [GPL 2](https://www.gnu.org/licenses/gpl-2.0.html)
-* **Versão:** 2026.1.1
+* **Versão:** 2026.1.0
 
 ## Descrição
 
-O Gênesis é um complemento para o NVDA desenvolvido para simplificar a criação de projetos de complementos.
+Genesis é um complemento para NVDA projetado para simplificar a criação de complementos para NVDA.
 
 Ele oferece uma interface gráfica totalmente acessível, permitindo definir os metadados iniciais e gerar automaticamente a estrutura necessária para iniciar o desenvolvimento de um novo complemento.
 
@@ -22,7 +22,7 @@ A estrutura dos projetos gerados é baseada no template oficial da comunidade NV
 * Geração automática da estrutura inicial do complemento.
 * Preenchimento dos metadados essenciais do projeto.
 * Opção para incluir pastas de documentação e localização.
-* Opção para clonar o repositório oficial do NVDA.
+* Opção para clonar o repositório oficial do template de complementos do NVDA.
 * Integração opcional com o GitHub para criação e publicação de repositórios.
 * Painel próprio de configurações no NVDA.
 * Armazenamento seguro do token de acesso ao GitHub por meio do Gerenciador de Credenciais do Windows.
@@ -91,7 +91,7 @@ Quando a publicação estiver desabilitada:
 
 ## Autenticação no GitHub
 
-Para criar e publicar repositórios no GitHub, o Gênesis utiliza um token de acesso pessoal (*Personal Access Token — PAT*).
+Para criar e publicar repositórios no GitHub, o Gênesis utiliza um token de acesso pessoal (*Personal Access Token - PAT*).
 
 Quando a opção **Permitir publicar repositório no GitHub** estiver habilitada, o Gênesis verificará se existe um token armazenado no Gerenciador de Credenciais do Windows.
 
@@ -162,15 +162,15 @@ Quando já existir um token armazenado, o Gênesis o recuperará automaticamente
 
 ## Atalhos de teclado
 
-| Atalho                | Ação                                 |
-| --------------------- | ------------------------------------ |
-| NVDA+Alt+G            | Abre o Gênesis.                      |
-| Alt+G                 | Gera um novo projeto.                |
-| Alt+T                 | Abre o gerenciamento de tokens       |
-| Alt+L                 | Limpa todos os campos.               |
-| Alt+N                 | Clona o repositório oficial do NVDA. |
-| Alt+C                 | Abre as configurações                |
-| Alt+A ou escape    ou | Fecha o Gênesis.                     |
+| Atalho | Ação                               |
+| ------------------ | ------------------------------------ |
+| NVDA+Alt+G | Abre o Gênesis.                       |
+| Alt+G | Gera um novo projeto.             |
+| Alt+M | Abre o gerenciamento de tokens               |
+| Alt+L | Limpa todos os campos.                   |
+| Alt+N | Clona o repositório oficial do NVDA. |
+| Alt+C | Abre as configurações                       |
+| Alt+A ou Esc ou | Fecha o Genesis.                      |
 
 ## Tradução
 

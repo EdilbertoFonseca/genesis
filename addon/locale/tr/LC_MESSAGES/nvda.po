@@ -1,0 +1,603 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: nvdaaddons\n"
+"Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
+"POT-Creation-Date: 2026-12-03 19:09+0000\n"
+"PO-Revision-Date: 2026-12-04 15:41\n"
+"Last-Translator: \n"
+"Language-Team: Turkish\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Crowdin-Project: nvdaaddons\n"
+"X-Crowdin-Project-ID: 780748\n"
+"X-Crowdin-Language: tr\n"
+"X-Crowdin-File: genesis.pot\n"
+"X-Crowdin-File-ID: 701\n"
+
+#. translators: Initial status message shown in the progress dialog when an operation starts.
+#: addon\globalPlugins\genesis\dialogs.py:57
+msgid "Starting..."
+msgstr "Başlıyor..."
+
+#: addon\globalPlugins\genesis\dialogs.py:58
+msgid "Cancel"
+msgstr "İptal"
+
+#: addon\globalPlugins\genesis\dialogs.py:93
+msgid "GitHub authentication"
+msgstr "GitHub kimlik doğrulama"
+
+#: addon\globalPlugins\genesis\dialogs.py:107
+msgid "GitHub access token:"
+msgstr "GitHub erişim belirteci:"
+
+#: addon\globalPlugins\genesis\dialogs.py:137
+msgid "&Save token"
+msgstr "&Jetonu kaydet"
+
+#: addon\globalPlugins\genesis\dialogs.py:144
+msgid "&Remove token"
+msgstr "&Jetonu kaldır"
+
+#: addon\globalPlugins\genesis\dialogs.py:151
+msgid "&Cancel"
+msgstr "İ&ptal"
+
+#: addon\globalPlugins\genesis\dialogs.py:185
+msgid "A GitHub access token is already stored."
+msgstr "GitHub erişim belirteci zaten depolanıyor."
+
+#: addon\globalPlugins\genesis\dialogs.py:189
+msgid "No GitHub access token is currently stored."
+msgstr "Şu anda saklanan GitHub erişim belirteci yok."
+
+#: addon\globalPlugins\genesis\dialogs.py:196
+msgid "Unable to access the stored GitHub credential."
+msgstr "Saklanan GitHub kimlik bilgilerine erişilemiyor."
+
+#: addon\globalPlugins\genesis\dialogs.py:214
+msgid "Please enter a GitHub access token."
+msgstr "Lütfen bir GitHub erişim belirteci girin."
+
+#: addon\globalPlugins\genesis\dialogs.py:215
+#: addon\globalPlugins\genesis\main.py:361
+#: addon\globalPlugins\genesis\main.py:413
+#: addon\globalPlugins\genesis\main.py:481
+msgid "Missing information"
+msgstr "Eksik bilgi"
+
+#: addon\globalPlugins\genesis\dialogs.py:224
+msgid "The GitHub access token is invalid or could not be validated. Please check your token and try again."
+msgstr "GitHub erişim belirteci geçersiz veya doğrulanamadı. Lütfen jetonunuzu kontrol edip tekrar deneyin."
+
+#: addon\globalPlugins\genesis\dialogs.py:227
+#: addon\globalPlugins\genesis\main.py:507
+#: addon\globalPlugins\genesis\main.py:536
+#: addon\globalPlugins\genesis\main.py:551
+msgid "Authentication error"
+msgstr "Kimlik doğrulama hatası"
+
+#: addon\globalPlugins\genesis\dialogs.py:243
+msgid "Failed to save the GitHub access token in Windows Credential Manager."
+msgstr "GitHub erişim belirteci Windows Kimlik Bilgisi Yöneticisi'ne kaydedilemedi."
+
+#: addon\globalPlugins\genesis\dialogs.py:245
+#: addon\globalPlugins\genesis\dialogs.py:284
+#: addon\globalPlugins\genesis\main.py:371
+msgid "Error"
+msgstr "Hata"
+
+#: addon\globalPlugins\genesis\dialogs.py:263
+msgid "Are you sure you want to remove the stored GitHub access token?"
+msgstr "Depolanan GitHub erişim belirtecini kaldırmak istediğinizden emin misiniz?"
+
+#: addon\globalPlugins\genesis\dialogs.py:265
+msgid "Confirm removal"
+msgstr "Kaldırma işlemini onaylayın"
+
+#: addon\globalPlugins\genesis\dialogs.py:282
+msgid "Failed to remove the GitHub access token from Windows Credential Manager."
+msgstr "GitHub erişim belirteci Windows Kimlik Bilgisi Yöneticisi'nden kaldırılamadı."
+
+#: addon\globalPlugins\genesis\dialogs.py:292
+msgid "The GitHub access token was successfully removed."
+msgstr "GitHub erişim belirteci başarıyla kaldırıldı."
+
+#: addon\globalPlugins\genesis\dialogs.py:293
+msgid "Success"
+msgstr "Başarılı"
+
+#. translators: Title of the settings panel for the Genesis add-on, shown in NVDA settings dialog.
+#: addon\globalPlugins\genesis\dialogs.py:309
+msgid "Genesis settings"
+msgstr "Genesis ayarları"
+
+#: addon\globalPlugins\genesis\dialogs.py:324
+msgid "Username or organization:"
+msgstr "Kullanıcı adı veya kuruluş:"
+
+#. translators: Label for the checkbox that allows publishing the repository on GitHub.
+#: addon\globalPlugins\genesis\dialogs.py:343
+msgid "Allow publishing repository on GitHub"
+msgstr "GitHub'da deponun yayınlanmasına izin ver"
+
+#. translators: Label for the checkbox that makes the repository private.
+#: addon\globalPlugins\genesis\dialogs.py:353
+msgid "Make repository private"
+msgstr "Depoyu özel yap"
+
+#. translators: Label for the default project directory field.
+#: addon\globalPlugins\genesis\dialogs.py:364
+msgid "Default project directory:"
+msgstr "Varsayılan proje dizini:"
+
+#: addon\globalPlugins\genesis\dialogs.py:374
+msgid "Choose where new add-ons will be created"
+msgstr "Yeni eklentilerin nerede oluşturulacağını seçin"
+
+#: addon\globalPlugins\genesis\dialogs.py:390
+msgid "Add-on creator:"
+msgstr "Eklenti oluşturucu:"
+
+#: addon\globalPlugins\genesis\dialogs.py:415
+msgid "Email address:"
+msgstr "E-posta adresi:"
+
+#. Destination folder
+#: addon\globalPlugins\genesis\main.py:132
+msgid "Local folder of the Add-on"
+msgstr "Eklentinin yerel klasörü"
+
+#: addon\globalPlugins\genesis\main.py:135
+msgid "Directory path:"
+msgstr "Dizin yolu:"
+
+#: addon\globalPlugins\genesis\main.py:138
+msgid "Select the destination folder"
+msgstr "Hedef klasörü seçin"
+
+#. Add-on Information
+#: addon\globalPlugins\genesis\main.py:147
+msgid "Add-on information"
+msgstr "Eklenti bilgileri"
+
+#: addon\globalPlugins\genesis\main.py:150
+msgid "Add-on name:"
+msgstr "Eklenti adı:"
+
+#: addon\globalPlugins\genesis\main.py:155
+msgid "Summary:"
+msgstr "Özet:"
+
+#: addon\globalPlugins\genesis\main.py:160
+msgid "Description:"
+msgstr "Açıklama:"
+
+#: addon\globalPlugins\genesis\main.py:168
+msgid "Version:"
+msgstr "Sürüm:"
+
+#: addon\globalPlugins\genesis\main.py:176
+msgid "Author:"
+msgstr "Yazar:"
+
+#: addon\globalPlugins\genesis\main.py:184
+msgid "Minimum version of NVDA:"
+msgstr "Minimum NVDA sürümü:"
+
+#: addon\globalPlugins\genesis\main.py:200
+msgid "Last tested NVDA version:"
+msgstr "En son test edilen NVDA sürümü:"
+
+#. Module
+#: addon\globalPlugins\genesis\main.py:217
+msgid "Add-on modules"
+msgstr "Eklenti modülleri"
+
+#: addon\globalPlugins\genesis\main.py:220
+msgid "Module:"
+msgstr "Modül:"
+
+#: addon\globalPlugins\genesis\main.py:240
+msgid "Add-on location"
+msgstr "Eklenti konumu"
+
+#: addon\globalPlugins\genesis\main.py:249
+msgid "Include doc"
+msgstr "Belgeyi ekle"
+
+#: addon\globalPlugins\genesis\main.py:253
+msgid "Include locale"
+msgstr "Yerelleştirmeleri ekle"
+
+#. Buttons
+#: addon\globalPlugins\genesis\main.py:262
+msgid "Actions"
+msgstr "Eylemler"
+
+#: addon\globalPlugins\genesis\main.py:270
+msgid "&Generate"
+msgstr "&Oluştur"
+
+#: addon\globalPlugins\genesis\main.py:276
+msgid "&Manage GitHub token. "
+msgstr "&GitHub jetonunu yönet. "
+
+#: addon\globalPlugins\genesis\main.py:282
+msgid "C&lean"
+msgstr "&Temizle"
+
+#: addon\globalPlugins\genesis\main.py:288
+msgid "Clone the official &NVDA repository."
+msgstr "Resmi &NVDA deposunu klonla."
+
+#: addon\globalPlugins\genesis\main.py:297
+msgid "&Settings"
+msgstr "&Ayarlar"
+
+#: addon\globalPlugins\genesis\main.py:304
+msgid "C&ancel"
+msgstr "İ&ptal"
+
+#: addon\globalPlugins\genesis\main.py:347
+msgid "An add-on creation is already in progress."
+msgstr "Bir eklenti oluşturma işlemi zaten devam ediyor."
+
+#: addon\globalPlugins\genesis\main.py:348
+#: addon\globalPlugins\genesis\main.py:677
+msgid "Warning"
+msgstr "Uyarı"
+
+#: addon\globalPlugins\genesis\main.py:360
+msgid "Directory path cannot be empty."
+msgstr "Dizin yolu boş olamaz."
+
+#: addon\globalPlugins\genesis\main.py:369
+msgid "The selected directory is not writable. Please choose another directory."
+msgstr "Seçilen dizin yazılabilir değil. Lütfen başka bir dizin seçin."
+
+#: addon\globalPlugins\genesis\main.py:381
+msgid "Addon name"
+msgstr "Eklenti adı"
+
+#: addon\globalPlugins\genesis\main.py:385
+msgid "Addon summary"
+msgstr "Eklenti özeti"
+
+#: addon\globalPlugins\genesis\main.py:389
+msgid "Addon description"
+msgstr "Eklenti açıklaması"
+
+#: addon\globalPlugins\genesis\main.py:393
+msgid "Author"
+msgstr "Yazar"
+
+#: addon\globalPlugins\genesis\main.py:397
+msgid "Version"
+msgstr "Sürüm"
+
+#: addon\globalPlugins\genesis\main.py:401
+msgid "Minimum NVDA Version"
+msgstr "Minimum NVDA Sürümü"
+
+#: addon\globalPlugins\genesis\main.py:405
+msgid "Last Tested NVDA Version"
+msgstr "Son Test Edilen NVDA Sürümü"
+
+#: addon\globalPlugins\genesis\main.py:412
+#, python-brace-format
+msgid "The field '{}' cannot be empty."
+msgstr "'{}' alanı boş olamaz."
+
+#: addon\globalPlugins\genesis\main.py:423
+msgid "Invalid add-on name. Use only uppercase or lowercase letters, numbers and underscores, and do not start with a number."
+msgstr "Geçersiz eklenti adı. Yalnızca büyük veya küçük harf, rakam ve alt çizgi kullanın ve rakamla başlamayın."
+
+#: addon\globalPlugins\genesis\main.py:427
+msgid "Invalid name"
+msgstr "Geçersiz ad"
+
+#: addon\globalPlugins\genesis\main.py:440
+msgid "Minimum NVDA version is invalid. Expected format: YYYY.Major or YYYY.Major.Patch (e.g. 2023.3 or 2023.3.2)"
+msgstr "Minimum NVDA sürümü geçersiz. Beklenen format: YYYY.Major veya YYYY.Major.Patch (ör. 2023.3 veya 2023.3.2)"
+
+#: addon\globalPlugins\genesis\main.py:444
+#: addon\globalPlugins\genesis\main.py:457
+msgid "Invalid version"
+msgstr "Geçersiz sürüm"
+
+#: addon\globalPlugins\genesis\main.py:453
+msgid "Last tested NVDA version is invalid. Expected format: YYYY.Major or YYYY.Major.Patch (e.g. 2023.3 or 2023.3.2)"
+msgstr "Son test edilen NVDA sürümü geçersiz. Beklenen format: YYYY.Major veya YYYY.Major.Patch (ör. 2023.3 veya 2023.3.2)"
+
+#: addon\globalPlugins\genesis\main.py:478
+msgid "GitHub username or organization is not configured. Please configure it in Genesis settings."
+msgstr "GitHub kullanıcı adı veya kuruluşu yapılandırılmamış. Lütfen bunu Genesis ayarlarında yapılandırın."
+
+#: addon\globalPlugins\genesis\main.py:488
+msgid "Owner contains invalid characters."
+msgstr "Sahip geçersiz karakterler içeriyor."
+
+#: addon\globalPlugins\genesis\main.py:489
+msgid "Invalid owner"
+msgstr "Geçersiz sahip"
+
+#: addon\globalPlugins\genesis\main.py:505
+#: addon\globalPlugins\genesis\main.py:548
+msgid "Unable to access the GitHub credential stored in Windows Credential Manager."
+msgstr "Windows Kimlik Bilgisi Yöneticisi'nde depolanan GitHub kimlik bilgilerine erişilemiyor."
+
+#: addon\globalPlugins\genesis\main.py:516
+#: addon\globalPlugins\genesis\main.py:601
+msgid "GitHub Authentication"
+msgstr "GitHub Kimlik Doğrulama"
+
+#: addon\globalPlugins\genesis\main.py:533
+msgid "No GitHub access token was found. Please register a token before continuing."
+msgstr "GitHub erişim belirteci bulunamadı. Lütfen devam etmeden önce bir jeton kaydedin."
+
+#: addon\globalPlugins\genesis\main.py:581
+msgid "Creating Add-on"
+msgstr "Eklenti Oluşturuluyor"
+
+#: addon\globalPlugins\genesis\main.py:635
+msgid "Choose the folder where the NVDA repository will be cloned:"
+msgstr "NVDA deposunun kopyalanacağı klasörü seçin:"
+
+#: addon\globalPlugins\genesis\main.py:640
+msgid "Clone canceled by the user."
+msgstr "Klonlama işlemi kullanıcı tarafından iptal edildi."
+
+#: addon\globalPlugins\genesis\main.py:641
+msgid "Info"
+msgstr "Bilgi"
+
+#: addon\globalPlugins\genesis\main.py:650
+msgid "Cloning NVDA Repository"
+msgstr "NVDA Deposu Klonlanıyor"
+
+#: addon\globalPlugins\genesis\main.py:676
+msgid "Please wait for the add-on creation to finish before closing."
+msgstr "Lütfen kapatmadan önce eklenti oluşturma işleminin bitmesini bekleyin."
+
+#: addon\globalPlugins\genesis\main.py:691
+msgid "Message"
+msgstr "Mesaj"
+
+#. translators: Error message shown when repository creation is disabled.
+#: addon\globalPlugins\genesis\repo.py:62
+msgid "Repository creation is disabled in the add-on settings."
+msgstr "Eklenti ayarlarında depo oluşturma devre dışı bırakıldı."
+
+#. translators: Error message shown when the GitHub access token is missing.
+#: addon\globalPlugins\genesis\repo.py:73
+msgid "Missing GitHub access token."
+msgstr "GitHub erişim belirteci eksik."
+
+#. translators: Error message shown when the GitHub owner or organization is missing.
+#: addon\globalPlugins\genesis\repo.py:77
+msgid "GitHub owner/organization was not provided."
+msgstr "GitHub sahibi/kuruluşu belirtilmemiş."
+
+#. translators: Error message shown when the repository name is missing.
+#: addon\globalPlugins\genesis\repo.py:81
+msgid "Repository name was not provided."
+msgstr "Depo adı belirtilmedi."
+
+#. translators: Error message shown when the connection to GitHub fails.
+#: addon\globalPlugins\genesis\repo.py:110
+#, python-brace-format
+msgid "Connection error: {}"
+msgstr "Bağlantı hatası: {}"
+
+#: addon\globalPlugins\genesis\repo.py:133
+msgid "Repository created successfully!"
+msgstr "Depo başarıyla oluşturuldu!"
+
+#. translators: Error message shown when the GitHub token is invalid.
+#: addon\globalPlugins\genesis\repo.py:136
+msgid "Invalid token or insufficient permissions."
+msgstr "Geçersiz belirteç veya yetersiz izinler."
+
+#. translators: Generic error message returned when GitHub provides no details.
+#: addon\globalPlugins\genesis\repo.py:154
+msgid "Unknown error."
+msgstr "Bilinmeyen hata."
+
+#. translators: Label preceding additional error details returned by GitHub.
+#: addon\globalPlugins\genesis\repo.py:168
+msgid "Details:"
+msgstr "Ayrıntılar:"
+
+#. translators: Error message containing the HTTP status returned by GitHub.
+#: addon\globalPlugins\genesis\repo.py:175
+#, python-brace-format
+msgid "Error ({}): {}"
+msgstr "Hata ({}): {}"
+
+#. translators: Initial status message shown in the progress dialog when an operation starts.
+#: addon\globalPlugins\genesis\workerThreads.py:75
+msgid "Checking destination folder..."
+msgstr "Hedef klasör kontrol ediliyor..."
+
+#. translators: Status message shown in the progress dialog when an existing folder is removed.
+#: addon\globalPlugins\genesis\workerThreads.py:80
+msgid "Removing existing folder..."
+msgstr "Mevcut klasör kaldırılıyor..."
+
+#. translators: Message displayed when the clone operation is canceled.
+#: addon\globalPlugins\genesis\workerThreads.py:85
+#: addon\globalPlugins\genesis\workerThreads.py:134
+#: addon\globalPlugins\genesis\workerThreads.py:144
+#: addon\globalPlugins\genesis\workerThreads.py:175
+msgid "Clone operation canceled."
+msgstr "Klonlama işlemi iptal edildi."
+
+#. translators: Status message shown in the progress dialog when the NVDA repository is being cloned.
+#: addon\globalPlugins\genesis\workerThreads.py:89
+msgid "Cloning NVDA repository..."
+msgstr "NVDA deposu klonlanıyor..."
+
+#. translators: Message displayed when the operation is canceled and the cloned folder is removed.
+#: addon\globalPlugins\genesis\workerThreads.py:101
+msgid "Operation canceled and folder removed."
+msgstr "İşlem iptal edildi ve klasör kaldırıldı."
+
+#. translators: Status message shown when the finalizing step begins.
+#: addon\globalPlugins\genesis\workerThreads.py:105
+msgid "Finalizing..."
+msgstr "Son aşamaya geliniyor..."
+
+#. translators: Message displayed when the cloning is successful.
+#: addon\globalPlugins\genesis\workerThreads.py:109
+msgid "Clone completed successfully!"
+msgstr "Klonlama işlemi başarıyla tamamlandı!"
+
+#. translators: Status message shown when an error occurs.
+#: addon\globalPlugins\genesis\workerThreads.py:113
+msgid "Error occurred."
+msgstr "Hata oluştu."
+
+#: addon\globalPlugins\genesis\workerThreads.py:114
+#, python-brace-format
+msgid "Error while cloning the repository: {}"
+msgstr "Depo klonlanırken hata oluştu: {}"
+
+#. translators: Status message shown when the repository is cloned successfully.
+#: addon\globalPlugins\genesis\workerThreads.py:137
+#: addon\globalPlugins\genesis\workerThreads.py:182
+msgid "Repository cloned successfully."
+msgstr "Depo başarıyla klonlandı."
+
+#. translators: Error message displayed when cloning the repository fails.
+#: addon\globalPlugins\genesis\workerThreads.py:188
+#, python-brace-format
+msgid "Error cloning repository: {}"
+msgstr "Depo klonlanırken hata oluştu: {}"
+
+#: addon\globalPlugins\genesis\workerThreads.py:189
+msgid "Unknown Git error."
+msgstr "Bilinmeyen Git hatası."
+
+#: addon\globalPlugins\genesis\workerThreads.py:259
+msgid "Unable to retrieve the GitHub access token from Windows Credential Manager."
+msgstr "GitHub erişim belirteci Windows Kimlik Bilgisi Yöneticisi'nden alınamıyor."
+
+#: addon\globalPlugins\genesis\workerThreads.py:267
+msgid "GitHub authentication token is missing. Please register a token before continuing."
+msgstr "GitHub kimlik doğrulama belirteci eksik. Lütfen devam etmeden önce bir jeton kaydedin."
+
+#. translators: Status message shown when the GitHub repository is being created.
+#: addon\globalPlugins\genesis\workerThreads.py:280
+msgid "Creating GitHub repository..."
+msgstr "GitHub deposu oluşturuluyor..."
+
+#. translators: Title displayed when GitHub repository creation fails.
+#: addon\globalPlugins\genesis\workerThreads.py:292
+msgid "GitHub Error"
+msgstr "GitHub Hatası"
+
+#. translators: Status message shown when GitHub repository creation is skipped.
+#: addon\globalPlugins\genesis\workerThreads.py:296
+msgid "Skipping GitHub repository creation..."
+msgstr "GitHub deposu oluşturma işlemi atlanıyor..."
+
+#: addon\globalPlugins\genesis\workerThreads.py:306
+msgid "Waiting for GitHub repository..."
+msgstr "GitHub deposu bekleniyor..."
+
+#. translators: Status message shown when the template repository is being cloned.
+#: addon\globalPlugins\genesis\workerThreads.py:312
+msgid "Cloning template repository..."
+msgstr "Şablon deposu klonlanıyor..."
+
+#. STEP 3 - Create add-on structure.
+#. translators: Status message shown when the add-on structure is being generated.
+#: addon\globalPlugins\genesis\workerThreads.py:321
+msgid "Generating add-on structure..."
+msgstr "Eklenti yapısı oluşturuluyor..."
+
+#. STEP 4 - Fill template files.
+#. translators: Status message shown when the template files are being filled.
+#: addon\globalPlugins\genesis\workerThreads.py:338
+msgid "Finalizing add-on..."
+msgstr "Eklentinin son hali veriliyor..."
+
+#. translators: Status message shown when generated files are being committed.
+#: addon\globalPlugins\genesis\workerThreads.py:356
+msgid "Committing add-on files..."
+msgstr "Eklenti dosyaları aktarılıyor..."
+
+#. translators: Status message displayed when the add-on creation is completed.
+#: addon\globalPlugins\genesis\workerThreads.py:363
+msgid "Completed."
+msgstr "Tamamlandı."
+
+#: addon\globalPlugins\genesis\workerThreads.py:368
+msgid "The necessary structure for the development of the add-on was successfully created!"
+msgstr "Eklentinin geliştirilmesi için gerekli yapı başarıyla oluşturuldu!"
+
+#: addon\globalPlugins\genesis\workerThreads.py:382
+#, python-brace-format
+msgid "An error occurred during the creation of the add-on: {}"
+msgstr "Eklentinin oluşturulması sırasında bir hata oluştu: {}"
+
+#. translators: Message displayed when add-on creation is canceled.
+#: addon\globalPlugins\genesis\workerThreads.py:443
+msgid "Add-on creation was canceled."
+msgstr "Eklenti oluşturma işlemi iptal edildi."
+
+#. Push using temporary authentication.
+#. The token is not saved in .git/config.
+#. translators: Status message shown when changes are being sent to GitHub.
+#: addon\globalPlugins\genesis\workerThreads.py:512
+msgid "Publishing changes to GitHub..."
+msgstr "Değişiklikler GitHub'da yayınlanıyor..."
+
+#: addon\globalPlugins\genesis\workerThreads.py:539
+#, python-brace-format
+msgid "Could not publish the generated files to GitHub: {}"
+msgstr "Oluşturulan dosyalar GitHub'da yayınlanamadı: {}"
+
+#. Translators: Text displayed in NVDA help.
+#: addon\globalPlugins\genesis\__init__.py:93
+msgid "This add-on offers practical tools for developers to create new NVDA add-ons."
+msgstr "Bu eklenti, geliştiricilerin yeni NVDA eklentileri oluşturmaları için pratik araçlar sunar."
+
+#: addon\globalPlugins\genesis\__init__.py:99
+#, python-brace-format
+msgid "An instance of {} is already open."
+msgstr "{} örneği zaten açık."
+
+#. Add-on summary/title, usually the user visible name of the add-on
+#. Translators: Summary/title for this add-on
+#. to be shown on installation and add-on information found in add-on store
+#: buildVars.py:20
+msgid "Genesis - Add-on Project Generator for NVDA"
+msgstr "Genesis - NVDA için Eklenti Proje Oluşturucu"
+
+#. Add-on description
+#. Translators: Long description to be shown for this add-on on add-on information from add-on store
+#: buildVars.py:23
+msgid "This NVDA add-on provides a practical and accessible tool for developers to efficiently create new add-ons.\n\n"
+"It features an intuitive interface for configuring key project information - such as name, description, author, version, and minimum NVDA requirements - and automatically generates the initial project structure based on a customizable template.\n\n"
+"Shortcut: NVDA+alt+G."
+msgstr "Bu NVDA eklentisi, geliştiricilerin verimli bir şekilde yeni eklentiler oluşturması için pratik ve erişilebilir bir araç sağlar.\n\n"
+"Ad, açıklama, yazar, sürüm ve minimum NVDA gereklilikleri gibi önemli proje bilgilerini yapılandırmak için sezgisel bir arayüze sahiptir ve özelleştirilebilir bir şablona dayalı olarak başlangıç ​​proje yapısını otomatik olarak oluşturur.\n\n"
+"Kısayol: NVDA+alt+G."
+
+#. Brief changelog for this version
+#. Translators: what's new content for the add-on version to be shown in the add-on store
+#: buildVars.py:32
+msgid "# Changelog\n\n"
+"Update version metadata and documentation, add the Brazilian Portuguese locale,\n"
+"raise the Crowdin translation threshold, and migrate pre-commit configuration\n"
+"to prek."
+msgstr "# Değişiklik günlüğü\n\n"
+"Sürüm meta verilerini ve belgelerini güncelleyin, Brezilya Portekizcesi yerel ayarını ekleyin,\n"
+"Crowdin çeviri eşiğini yükseltin ve taahhüt öncesi yapılandırmayı taşıyın\n"
+"İşte bu kadar."
+
