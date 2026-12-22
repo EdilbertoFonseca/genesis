@@ -273,7 +273,7 @@ class Genesis(wx.Dialog):
 
 		manageGitHubTokenButton = wx.Button(
 			panel,
-			label=_("&Manage GitHub token. "),
+			label=_("Manage GitHub to&ken. "),
 		)
 		manageGitHubTokenButton.Bind(wx.EVT_BUTTON, self.onManageGitHubToken)
 

@@ -162,15 +162,15 @@ If a token is already stored, Genesis automatically retrieves it during the crea
 
 ## Keyboard Shortcuts
 
-| Shortcut           | Action                               |
-| ------------------ | ------------------------------------ |
-| NVDA+Alt+G         | Opens Genesis.                       |
-| Alt+G              | Generates a new project.             |
-| Alt+M              | Opens token management               |
-| Alt+L              | Clears all fields.                   |
-| Alt+N              | Clones the official NVDA repository. |
-| Alt+S              | Opens settings                       |
-| Alt+A or escape or | Closes Genesis.                      |
+| Shortcut        | Action                               |
+| --------------- | ------------------------------------ |
+| NVDA+Alt+G      | Opens Genesis.                       |
+| Alt+G           | Generates a new project.             |
+| Alt+K           | Opens token management               |
+| Alt+L           | Clears all fields.                   |
+| Alt+N           | Clones the official NVDA repository. |
+| Alt+S           | Opens settings                       |
+| Alt+A or escape | Closes Genesis.                      |
 
 ## Translation
 
