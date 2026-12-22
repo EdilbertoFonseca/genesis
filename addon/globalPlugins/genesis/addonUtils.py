@@ -22,7 +22,7 @@ import re
 import tempfile
 from pathlib import Path
 
-import versionInfo
+import buildVersion
 from logHandler import log
 
 
@@ -30,7 +30,7 @@ from logHandler import log
 DEFAULTS = {
 	"version": "2026.1.0",
 	"minNVDA": "2026.1.0",
-	"lastNVDA": versionInfo.version,
+	"lastNVDA": buildVersion.version,
 }
 
 
