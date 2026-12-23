@@ -162,15 +162,15 @@ Quando já existir um token armazenado, o Gênesis o recuperará automaticamente
 
 ## Atalhos de teclado
 
-| Atalho       | Ação                                 |
-| ------------ | ------------------------------------ |
-| NVDA+Alt+G   | Abre o Gênesis.                      |
-| Alt+G        | Gera um novo projeto.                |
-| Alt+K        | Abre o gerenciamento de tokens       |
-| Alt+L        | Limpa todos os campos.               |
-| Alt+N        | Clona o repositório oficial do NVDA. |
-| Alt+C        | Abre as configurações                |
-| Alt+A ou Esc | Fecha o Genesis.                     |
+| Shortcut        | Action                               |
+| --------------- | ------------------------------------ |
+| NVDA+Alt+G      | Opens Genesis.                       |
+| Alt+G           | Generates a new project.             |
+| Alt+K           | Opens token management               |
+| Alt+L           | Clears all fields.                   |
+| Alt+N           | Clones the official NVDA repository. |
+| Alt+S           | Opens settings                       |
+| Alt+A or escape | Closes Genesis.                      |
 
 ## Tradução
 

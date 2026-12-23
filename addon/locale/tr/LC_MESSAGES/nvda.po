@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nvdaaddons\n"
 "Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
-"POT-Creation-Date: 2026-12-03 19:09+0000\n"
-"PO-Revision-Date: 2026-12-21 10:01\n"
+"POT-Creation-Date: 2026-12-23 02:03+0000\n"
+"PO-Revision-Date: 2026-12-23 02:05\n"
 "Last-Translator: \n"
 "Language-Team: Turkish\n"
 "Language: tr_TR\n"
@@ -223,8 +223,8 @@ msgid "&Generate"
 msgstr "&Oluştur"
 
 #: addon\globalPlugins\genesis\main.py:276
-msgid "&Manage GitHub token. "
-msgstr "&GitHub jetonunu yönet. "
+msgid "Manage GitHub to&ken. "
+msgstr ""
 
 #: addon\globalPlugins\genesis\main.py:282
 msgid "C&lean"

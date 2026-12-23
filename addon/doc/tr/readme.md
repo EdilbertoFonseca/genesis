@@ -162,15 +162,15 @@ Bir belirteç zaten depolanmışsa, Genesis, oluşturma ve yayınlama süreci s�
 
 ## Klavye Kısayolları
 
-| Kısayol | Eylem                               |
-| ------------------ | ------------------------------------ |
-| NVDA+Alt+G | Genesis'i açar.                       |
-| Alt+G | Yeni bir proje oluşturur.             |
-| Alt+M | Belirteç yöneticisini açar               |
-| Alt+L | Tüm alanları temizler.                   |
-| Alt+N | Resmi NVDA deposunu klonlar. |
-| Alt+S | Ayarları açar                       |
-| Alt+A veya Escape | Genesis'i kapatır.                      |
+| Shortcut        | Action                               |
+| --------------- | ------------------------------------ |
+| NVDA+Alt+G      | Opens Genesis.                       |
+| Alt+G           | Generates a new project.             |
+| Alt+K           | Opens token management               |
+| Alt+L           | Clears all fields.                   |
+| Alt+N           | Clones the official NVDA repository. |
+| Alt+S           | Opens settings                       |
+| Alt+A or escape | Closes Genesis.                      |
 
 ## Çeviri
 

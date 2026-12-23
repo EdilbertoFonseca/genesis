@@ -162,15 +162,15 @@ Genesis предназначен для:
 
 ## Сочетания Клавиш
 
-| Сочетание           | Действие                               |
-| ------------------ | ------------------------------------ |
-| NVDA+Alt+G         | Открывает Genesis.                       |
-| Alt+G              | Создаёт новый проект.             |
-| Alt+M              | Открывает управление кодами               |
-| Alt+L              | Очищает все поля.                   |
-| Alt+N              | Клонирует официальный репозиторий NVDA. |
-| Alt+S              | Открывает настройки                       |
-| Alt+A или escape или | Завершает Genesis.                      |
+| Shortcut        | Action                               |
+| --------------- | ------------------------------------ |
+| NVDA+Alt+G      | Opens Genesis.                       |
+| Alt+G           | Generates a new project.             |
+| Alt+K           | Opens token management               |
+| Alt+L           | Clears all fields.                   |
+| Alt+N           | Clones the official NVDA repository. |
+| Alt+S           | Opens settings                       |
+| Alt+A or escape | Closes Genesis.                      |
 
 ## Перевод
 
